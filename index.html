@@ -1,621 +1,268 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SDC-ONE — Intelligent Axis Controller</title>
+  <title>SDC-ONE — Stardust Controls</title>
+  <meta name="description" content="SDC-ONE is a fully integrated stepper axis controller and driver. Mount behind the motor, speak CAN, move." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Exo+2:ital,wght@0,300;0,400;0,600;0,800;1,300&display=swap"
-    rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Stardust Controls home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">STARDUST</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#product">Product</a>
+      <a href="#platform">Platform</a>
+      <a href="#applications">Applications</a>
+      <a href="#specs">Specs</a>
+    </nav>
+    <a class="header-cta" href="#order">Order Now</a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
 
-  <!-- NAV -->
-  <nav>
-    <div class="nav-logo">
-      <div class="dot"></div>
-      STARDUST CONTROLS
-    </div>
-    <ul class="nav-links">
-      <li><a href="#features">Features</a></li>
-      <li><a href="#specs">Specs</a></li>
-      <li><a href="#how">How It Works</a></li>
-      <li><a href="#interfaces">Interfaces</a></li>
-      <li><a href="#docs">Docs</a></li>
-    </ul>
-    <button class="nav-cta">Watch Demo</button>
-  </nav>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-grid-bg"></div>
-    <div class="hero-left">
-      <div class="hero-tag">Modular Fully Integrated Axis Controller cum Driver</div>
-      <h1>
-        Axis Control<br>
-        Like <span class="accent-word">A</span>
-        <span class="accent-word2"> Pro</span>
-      </h1>
-      <p class="hero-sub">
-        SDC-ONE is a compact, fully integrated motor controller cum driver board that has everything you need to control
-        an axis with extremely easy integration, easier than making a sandwich!
-      </p>
-      <div class="hero-stats">
-        <div class="hero-stat">
-          <div class="val">1Mbps</div>
-          <div class="lbl">Max CAN Bus Speed</div>
-        </div>
-        <div class="hero-stat">
-          <div class="val green">10-24V</div>
-          <div class="lbl">Wide Voltage Range</div>
-        </div>
-        <div class="hero-stat">
-          <div class="val orange">Upto 64</div>
-          <div class="lbl">Nodes on the bus</div>
+  <main id="top">
+    <!-- HERO: one composition — brand, line, CTA, dominant product -->
+    <section class="hero">
+      <div class="hero-atmosphere" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="hero-brand">STARDUST CONTROLS</p>
+        <h1 class="hero-title">SDC ONE</h1>
+        <p class="hero-lede">
+          A fully integrated stepper axis controller and driver — mount it behind the motor, speak CAN, move.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#order">Order Now</a>
+          <a class="btn btn-ghost" href="#product">See Product</a>
         </div>
       </div>
-      <div class="hero-actions">
-        <button class="btn-primary">Order Now</button>
-        <button class="btn-secondary">View Datasheet →</button>
+      <figure class="hero-visual">
+        <img
+          src="images/SDC-ONE-15.png"
+          alt="SDC-ONE control board mounted on a NEMA stepper motor with gearbox"
+          width="1400"
+          height="1000"
+          fetchpriority="high"
+        />
+      </figure>
+    </section>
+
+    <!-- PRODUCT SHOWCASE — Vicharak-style product row -->
+    <section class="product" id="product">
+      <div class="section-head">
+        <p class="eyebrow">The Board</p>
+        <h2>Intelligent axis control,<br />built into the motor stack.</h2>
       </div>
-    </div>
-    <div class="hero-right">
-      <div class="board-wrapper">
-        <div class="board-glow"></div>
-        <div class="pcb">
-          <!-- Traces -->
-          <div class="pcb-trace t1"></div>
-          <div class="pcb-trace t2"></div>
-          <div class="pcb-trace t3"></div>
-          <div class="pcb-trace v1"></div>
-          <div class="pcb-trace v2"></div>
-          <div class="pcb-trace v3"></div>
-          <!-- Chips -->
-          <div class="chip main">MCU</div>
-          <div class="chip drv1">LIMIT SWITCHES</div>
-          <div class="chip drv2">CONTROLLER</div>
-          <div class="chip can">CAN</div>
-          <div class="chip pwr">10-24V</div>
-          <div class="chip osc">BRAKE</div>
-          <!-- Connectors -->
-          <div class="connector conn-can"></div>
-          <div class="connector conn-pwr"></div>
-          <div class="connector conn-motor"></div>
-          <!-- LEDs -->
-          <div class="led green"></div>
-          <div class="led yellow"></div>
-          <div class="led cyan"></div>
-          <div class="pcb-label">SDC-ONE v1.0 · Rev A</div>
+
+      <div class="product-stage">
+        <article class="product-feature">
+          <figure>
+            <img src="images/SDC-ONE-13.png" alt="Top-down view of the SDC-ONE black PCB" width="1200" height="1200" loading="lazy" />
+          </figure>
+          <div class="product-feature-copy">
+            <h3>SDC-ONE</h3>
+            <p>Controller, driver, and I/O in one compact board. NEMA-rear mount. CAN-native from the first frame.</p>
+            <a class="text-link" href="#specs">View specifications</a>
+          </div>
+        </article>
+
+        <div class="product-mosaic">
+          <figure class="mosaic-item">
+            <img src="images/SDC-ONE-02.png" alt="Side profile of motor with rear-mounted SDC-ONE board" width="1200" height="800" loading="lazy" />
+            <figcaption>Rear-mount form factor</figcaption>
+          </figure>
+          <figure class="mosaic-item">
+            <img src="images/SDC-ONE-07.png" alt="Three-quarter view of green PCB revision mounted on stepper" width="1200" height="800" loading="lazy" />
+            <figcaption>Dense connector layout</figcaption>
+          </figure>
+          <figure class="mosaic-item mosaic-wide">
+            <img src="images/SDC-ONE-10.png" alt="Integrated motor, gearbox, and control board assembly" width="1400" height="900" loading="lazy" />
+            <figcaption>Complete axis assembly</figcaption>
+          </figure>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- STATUS TICKER -->
-  <div class="status-ticker">
-    <div class="ticker-label">● LIVE STATUS</div>
-    <div class="ticker-track">
-      <div class="ticker-inner">
-        <div class="ticker-item">CAN Bus Speed <span>1 Mbps</span></div>
-        <div class="ticker-item">6 point ramp <span>Jerk free motion</span></div>
-        <div class="ticker-item">Supply Voltage <span>24V DC</span></div>
-        <div class="ticker-item">Temperature <span>42°C</span></div>
-        <div class="ticker-item">Network Nodes <span>4 active</span></div>
-        <div class="ticker-item">Fault Status <span style="color:var(--good)">NOMINAL</span></div>
-        <div class="ticker-item">Current Draw <span>1.2A/phase</span></div>
-        <div class="ticker-item">Microstepping <span>1/16</span></div>
-        <!-- duplicate for infinite scroll -->
-        <div class="ticker-item">CAN Bus Speed <span>1 Mbps</span></div>
-        <div class="ticker-item">Motor A Position <span>2048 steps</span></div>
-        <div class="ticker-item">Supply Voltage <span>24V DC</span></div>
-        <div class="ticker-item">Temperature <span>42°C</span></div>
-        <div class="ticker-item">Network Nodes <span>4 active</span></div>
-        <div class="ticker-item">Fault Status <span style="color:var(--good)">NOMINAL</span></div>
-        <div class="ticker-item">Current Draw <span>1.2A/phase</span></div>
-        <div class="ticker-item">Microstepping <span>1/16</span></div>
+    <!-- PLATFORM — like Vicharak's DAO / Periplex / Gati band -->
+    <section class="platform" id="platform">
+      <div class="section-head">
+        <p class="eyebrow">Platform</p>
+        <h2>From bus frames to<br />smooth motion.</h2>
+        <p class="section-lede">Host sends intent. SDC-ONE handles trajectory, current, and protection on the axis.</p>
       </div>
-    </div>
-  </div>
 
-  <!-- METRICS BAR -->
-  <div class="metrics-bar">
-    <div class="metric-item">
-      <div class="metric-dot good"></div>
-      <div class="metric-content">
-        <div class="metric-val">NEMA 17</div>
-        <div class="metric-lbl">Motor Profile</div>
+      <div class="platform-list">
+        <article class="platform-item">
+          <span class="platform-index">01</span>
+          <h3>CAN Motion Bus</h3>
+          <p>CAN 2.0 up to 1 Mbps. Daisy-chain dozens of axes. High-level commands, local execution.</p>
+        </article>
+        <article class="platform-item">
+          <span class="platform-index">02</span>
+          <h3>Onboard Trajectory</h3>
+          <p>Jerk-limited ramps and microstepping live on the MCU — no host PWM or step trains.</p>
+        </article>
+        <article class="platform-item">
+          <span class="platform-index">03</span>
+          <h3>Config &amp; SDK</h3>
+          <p>Web-based setup for the axis, then ship production code with the SDC-SDK.</p>
+        </article>
       </div>
-    </div>
-    <div class="metric-item">
-      <div class="metric-dot info"></div>
-      <div class="metric-content">
-        <div class="metric-val">CAN 2.0</div>
-        <div class="metric-lbl">Bus Protocol</div>
-      </div>
-    </div>
-    <div class="metric-item">
-      <div class="metric-dot good"></div>
-      <div class="metric-content">
-        <div class="metric-val">256</div>
-        <div class="metric-lbl">Max Microstepping</div>
-      </div>
-    </div>
-    <div class="metric-item">
-      <div class="metric-dot warn"></div>
-      <div class="metric-content">
-        <div class="metric-val">-20 — 80°C</div>
-        <div class="metric-lbl">Operating Temp</div>
-      </div>
-    </div>
-    <div class="metric-item">
-      <div class="metric-dot good"></div>
-      <div class="metric-content">
-        <div class="metric-val">40 × 40mm</div>
-        <div class="metric-lbl">Board Footprint</div>
-      </div>
-    </div>
-  </div>
 
-  <!-- FEATURES -->
-  <section class="features" id="features">
-    <div class="section-tag">Core Capabilities</div>
-    <h2 class="section-title">Built for Industrial<br>Precision</h2>
-    <p class="section-sub">Every feature is engineered for demanding automation and robotics environments where
-      reliability isn't optional.</p>
+      <ol class="steps">
+        <li>
+          <strong>Mount</strong>
+          <span>Snap to the motor rear. Wire limits, brake, encoder if needed.</span>
+        </li>
+        <li>
+          <strong>Connect</strong>
+          <span>Power and CAN on the same bus harness.</span>
+        </li>
+        <li>
+          <strong>Configure</strong>
+          <span>Set current, microstep, and node ID in the config GUI.</span>
+        </li>
+        <li>
+          <strong>Move</strong>
+          <span>Drive from your host with the SDK or raw CAN frames.</span>
+        </li>
+      </ol>
+    </section>
 
-    <div class="features-grid reveal">
-      <div class="feat-card" style="--accent-color: var(--accent)">
-        <span class="feat-icon">⚡</span>
-        <div class="feat-title">CAN Bus Native</div>
-        <div class="feat-desc">Full CAN 2.0 support at up to 1Mbps. Daisy-chain up to 64 motor nodes on a single bus
-          with collision-free arbitration.</div>
-        <div class="feat-badge" style="color:var(--accent);border-color:rgba(0,212,255,0.3)">ISO 11898</div>
+    <!-- APPLICATIONS — autonomy-style use cases -->
+    <section class="applications" id="applications">
+      <div class="section-head">
+        <p class="eyebrow">Applications</p>
+        <h2>Precision motion<br />where it matters.</h2>
       </div>
-      <div class="feat-card" style="--accent-color: var(--accent2)">
-        <span class="feat-icon">🎯</span>
-        <div class="feat-title">Closed-Loop Control</div>
-        <div class="feat-desc">Encoder feedback closes the loop. Real-time
-          position reporting over CAN.</div>
-        <div class="feat-badge" style="color:var(--accent2);border-color:rgba(0,240,160,0.3)">Encoder Ready</div>
-      </div>
-      <div class="feat-card" style="--accent-color: var(--accent3)">
-        <span class="feat-icon">🛡️</span>
-        <div class="feat-title">Fault Protection</div>
-        <div class="feat-desc">Overcurrent, Transient overvoltage, overtemperature, and stall detection with
-          configurable fault
-          thresholds. Fault events broadcast on CAN for system-wide awareness.</div>
-        <div class="feat-badge" style="color:var(--accent3);border-color:rgba(255,107,53,0.3)">Auto-Recovery</div>
-      </div>
-      <div class="feat-card" style="--accent-color: var(--accent4)">
-        <span class="feat-icon">📐</span>
-        <div class="feat-title">Microstepping Engine</div>
-        <div class="feat-desc">Hardware microstepping from full-step to 1/256 with smooth interpolation. Current shaping
-          ensures whisper-quiet operation even at high speeds.</div>
-        <div class="feat-badge" style="color:var(--accent4);border-color:rgba(255,204,0,0.3)">1/256 Step</div>
-      </div>
-      <div class="feat-card" style="--accent-color: var(--accent5)">
-        <span class="feat-icon">🔌</span>
-        <div class="feat-title">Behind-Motor Mount</div>
-        <div class="feat-desc">NEMA 17 compatible rear-mount form factor, No extra space needed for controllers.</div>
-        <div class="feat-badge" style="color:var(--accent5);border-color:rgba(176,96,255,0.3)">NEMA 17</div>
-      </div>
-      <div class="feat-card" style="--accent-color: var(--accent)">
-        <span class="feat-icon">🧠</span>
-        <div class="feat-title">Onboard MCU</div>
-        <div class="feat-desc">The onboard MCU handles trajectory planning, current control, and
-          CAN framing independently — no host CPU overhead.</div>
-        <div class="feat-badge" style="color:var(--accent);border-color:rgba(0,212,255,0.3)">Onboard Brain</div>
-      </div>
-    </div>
-  </section>
 
-  <!-- HOW IT WORKS -->
-  <section class="how" id="how">
-    <div class="section-tag">Integration</div>
-    <h2 class="section-title">From Bus to Motion<br>in 4 Steps</h2>
-    <p class="section-sub">SDC-ONE plugs into any existing CAN network. Your host just sends high-level commands — the
-      board handles everything else.</p>
-
-    <div class="steps reveal">
-      <div class="step">
-        <div class="step-num">01</div>
-        <div class="step-title">Mount to Motor</div>
-        <div class="step-desc">Snap the board onto the rear face of your motor. Connect the peripherals.</div>
-      </div>
-      <div class="step">
-        <div class="step-num">02</div>
-        <div class="step-title">Connect CAN Bus</div>
-        <div class="step-desc">Plug in Power and CAN bus.</div>
-      </div>
-      <div class="step">
-        <div class="step-num">03</div>
-        <div class="step-title">Configure Axis Parameters</div>
-        <div class="step-desc">Launch the web based config GUI tool for configuration and testing of the axis.</div>
-      </div>
-      <div class="step">
-        <div class="step-num">04</div>
-        <div class="step-title">Ready to go!</div>
-        <div class="step-desc">The hardware is now ready to use, write programs using the SDC-SDK and control your
-          machine however you like.</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SPECS -->
-  <section class="specs" id="specs">
-    <div class="section-tag">Technical Specifications</div>
-    <h2 class="section-title">Every Detail,<br>Measured</h2>
-    <p class="section-sub">Complete electrical, mechanical, and communication specifications for design integration.</p>
-
-    <div class="specs-layout">
-      <div>
-        <div class="spec-group reveal">
-          <div class="spec-group-title">Power</div>
-          <div class="spec-row">
-            <span class="spec-key">Input Voltage</span>
-            <span class="spec-val highlight">10 – 24V DC</span>
+      <div class="app-grid">
+        <article class="app-block app-large">
+          <img src="images/SDC-ONE-09.png" alt="Mobile robot chassis with SDC-ONE driving wheel axes" width="1600" height="1100" loading="lazy" />
+          <div class="app-copy">
+            <h3>Mobile robotics</h3>
+            <p>Distributed drive nodes on a shared CAN backbone — clean harness, local current control.</p>
           </div>
-          <div class="spec-row">
-            <span class="spec-key">Motor Current (per phase)</span>
-            <span class="spec-val">up to 1.4A</span>
+        </article>
+        <article class="app-block">
+          <img src="images/originals/SDC-ONE-10.png" alt="Linear ball-screw stage driven by SDC-ONE mounted stepper" width="1200" height="900" loading="lazy" />
+          <div class="app-copy">
+            <h3>Linear stages</h3>
+            <p>Ball screws and slides with integrated drive at the motor.</p>
           </div>
-          <div class="spec-row">
-            <span class="spec-key">Logic Supply</span>
-            <span class="spec-val">5V</span>
+        </article>
+        <article class="app-block">
+          <img src="images/SDC-ONE-16.png" alt="Open robot base showing control board and dual steppers" width="1200" height="900" loading="lazy" />
+          <div class="app-copy">
+            <h3>Automation cells</h3>
+            <p>Multi-axis machines without a cabinet full of drivers.</p>
           </div>
-          <div class="spec-row">
-            <span class="spec-key">Quiescent Current</span>
-            <span class="spec-val">35mA</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Thermal Shutdown</span>
-            <span class="spec-val">120°C</span>
-          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SPECS — clean, one job -->
+    <section class="specs" id="specs">
+      <div class="specs-intro">
+        <p class="eyebrow">Specifications</p>
+        <h2>Built for the panel<br />and the prototype bench.</h2>
+        <figure class="specs-visual">
+          <img src="images/SDC-ONE-06.png" alt="Close detail of SDC-ONE connectors and MCU" width="1000" height="1000" loading="lazy" />
+        </figure>
+      </div>
+      <dl class="spec-table">
+        <div>
+          <dt>Input voltage</dt>
+          <dd>10 – 24 V DC</dd>
         </div>
-
-        <div class="spec-group reveal reveal-delay-1">
-          <div class="spec-group-title">CAN Interface</div>
-          <div class="spec-row">
-            <span class="spec-key">Protocol</span>
-            <span class="spec-val highlight">CAN 2.0A / 2.0B</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Bit Rate</span>
-            <span class="spec-val">125k – 1 Mbps</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Max Nodes</span>
-            <span class="spec-val">64</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Transceiver</span>
-            <span class="spec-val">MCP2562FD (ISO 11898)</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Bus Protection</span>
-            <span class="spec-val">±58V common mode</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Termination</span>
-            <span class="spec-val">120Ω</span>
-          </div>
+        <div>
+          <dt>Motor current</dt>
+          <dd>Up to 1.4 A / phase</dd>
         </div>
+        <div>
+          <dt>Bus</dt>
+          <dd>CAN 2.0A / 2.0B · 125k – 1 Mbps</dd>
+        </div>
+        <div>
+          <dt>Nodes</dt>
+          <dd>Up to 64 on one bus</dd>
+        </div>
+        <div>
+          <dt>Microstepping</dt>
+          <dd>Full step → 1/256</dd>
+        </div>
+        <div>
+          <dt>Mount</dt>
+          <dd>NEMA 17 / 23 rear face</dd>
+        </div>
+        <div>
+          <dt>Footprint</dt>
+          <dd>55 × 40 × 12 mm · 28 g</dd>
+        </div>
+        <div>
+          <dt>Protection</dt>
+          <dd>Overcurrent · overtemp · stall</dd>
+        </div>
+      </dl>
+    </section>
 
-        <div class="spec-group reveal reveal-delay-2">
-          <div class="spec-group-title">Motor Drive</div>
-          <div class="spec-row">
-            <span class="spec-key">Driver IC</span>
-            <span class="spec-val">DRV8825 (dual)</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Microstepping</span>
-            <span class="spec-val highlight">Full → 1/256</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Current Sensing</span>
-            <span class="spec-val">20mΩ shunt + ADC</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Max Step Rate</span>
-            <span class="spec-val">200 kHz</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Decay Mode</span>
-            <span class="spec-val">Mixed (auto-select)</span>
-          </div>
+    <!-- ORDER CTA -->
+    <section class="order" id="order">
+      <div class="order-inner">
+        <p class="eyebrow">Get hardware</p>
+        <h2>Ready when your axis is.</h2>
+        <p class="order-lede">Evaluation boards ship fast. Volume pricing and custom firmware for OEM programs.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:contact@stardustcontrols.com">Request a Quote</a>
+          <a class="btn btn-ghost" href="#specs">Download Datasheet</a>
         </div>
       </div>
+      <figure class="order-visual">
+        <img src="images/SDC-ONE-05.png" alt="SDC-ONE product photography" width="1200" height="900" loading="lazy" />
+      </figure>
+    </section>
+  </main>
 
-      <div>
-        <div class="can-diagram reveal">
-          <div class="can-diagram-title">// CAN BUS TOPOLOGY</div>
-          <div class="can-bus-visual">
-            <div class="can-bus-line">
-              <div class="can-node host">HOST / PC</div>
-              <div class="can-wire w3"></div>
-              <div class="can-node controller">SDC-ONE #1</div>
-            </div>
-            <div style="padding: 8px 0; margin-left: 160px;">
-              <div style="display:flex; align-items:center; gap:0;">
-                <div style="width:1px; height:30px; background:var(--border2); margin-left:79px;"></div>
-              </div>
-            </div>
-            <div class="can-bus-line">
-              <div class="can-node motor">MOTOR A</div>
-              <div class="can-wire"></div>
-              <div class="can-node controller">SDC-ONE #2</div>
-            </div>
-            <div style="padding: 8px 0; margin-left: 160px;">
-              <div style="display:flex; align-items:center; gap:0;">
-                <div style="width:1px; height:30px; background:var(--border2); margin-left:79px;"></div>
-              </div>
-            </div>
-            <div class="can-bus-line">
-              <div class="can-node motor">MOTOR B</div>
-              <div class="can-wire w2"></div>
-              <div class="can-node controller">SDC-ONE #3</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="spec-group reveal reveal-delay-1" style="margin-top:24px;">
-          <div class="spec-group-title">Mechanical</div>
-          <div class="spec-row">
-            <span class="spec-key">Dimensions</span>
-            <span class="spec-val highlight">55 × 40 × 12mm</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Weight</span>
-            <span class="spec-val">28g</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Mount Pattern</span>
-            <span class="spec-val">NEMA 17 / 23</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Connector (Motor)</span>
-            <span class="spec-val">Spring-cage 4-pin</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Connector (CAN+PWR)</span>
-            <span class="spec-val">JST-PH 4-pin</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Operating Temp</span>
-            <span class="spec-val">-40 to +85°C</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- LIVE DASHBOARD -->
-  <section class="dashboard" id="dashboard">
-    <div class="section-tag">Real-Time Monitoring</div>
-    <h2 class="section-title">Always Know Your<br>Motor's State</h2>
-    <p class="section-sub">SDC-ONE streams telemetry on demand on the bus so your host always has a complete picture of
-      every
-      axis.</p>
-
-    <div class="dash-grid reveal">
-      <div class="dash-card">
-        <div class="dash-card-title">// AXIS TELEMETRY</div>
-        <div class="gauge-row">
-          <div class="gauge-item">
-            <div class="gauge-header">
-              <span class="gauge-label">Motor Current — Phase A</span>
-              <span class="gauge-val">1.24 A</span>
-            </div>
-            <div class="gauge-bar">
-              <div class="gauge-fill" style="width:49%; background: var(--accent);"></div>
-            </div>
-          </div>
-          <div class="gauge-item">
-            <div class="gauge-header">
-              <span class="gauge-label">Motor Current — Phase B</span>
-              <span class="gauge-val">1.18 A</span>
-            </div>
-            <div class="gauge-bar">
-              <div class="gauge-fill" style="width:47%; background: var(--accent);"></div>
-            </div>
-          </div>
-          <div class="gauge-item">
-            <div class="gauge-header">
-              <span class="gauge-label">Position (steps)</span>
-              <span class="gauge-val">2,048 / 3,200</span>
-            </div>
-            <div class="gauge-bar">
-              <div class="gauge-fill" style="width:64%; background: var(--accent2);"></div>
-            </div>
-          </div>
-          <div class="gauge-item">
-            <div class="gauge-header">
-              <span class="gauge-label">Velocity</span>
-              <span class="gauge-val">1,200 steps/s</span>
-            </div>
-            <div class="gauge-bar">
-              <div class="gauge-fill" style="width:37%; background: var(--accent2);"></div>
-            </div>
-          </div>
-          <div class="gauge-item">
-            <div class="gauge-header">
-              <span class="gauge-label">Board Temperature</span>
-              <span class="gauge-val">42°C / 85°C</span>
-            </div>
-            <div class="gauge-bar">
-              <div class="gauge-fill" style="width:49%; background: var(--warn);"></div>
-            </div>
-          </div>
-          <div class="gauge-item">
-            <div class="gauge-header">
-              <span class="gauge-label">Bus Utilization</span>
-              <span class="gauge-val">6.4%</span>
-            </div>
-            <div class="gauge-bar">
-              <div class="gauge-fill" style="width:6%; background: var(--good);"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="dash-card">
-        <div class="dash-card-title">// SUPPLY</div>
-        <div class="big-metric">
-          <div class="num">24.1</div>
-          <div class="unit">VOLTS DC</div>
-          <div class="status good">● NOMINAL</div>
-        </div>
-      </div>
-
-      <div class="dash-card">
-        <div class="dash-card-title">// FAULT REGISTER</div>
-        <div class="big-metric">
-          <div class="num" style="color:var(--good)">0x00</div>
-          <div class="unit">FAULT CODE</div>
-          <div class="status good">● ALL CLEAR</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- INTERFACES -->
-  <section class="interfaces" id="interfaces">
-    <div class="section-tag">Connectivity</div>
-    <h2 class="section-title">Fits Into Any<br>Architecture</h2>
-    <p class="section-sub">SDC-ONE speaks the languages your system already uses. Pick your host, write a few CAN
-      frames, and you're running.</p>
-
-    <div class="iface-grid reveal">
-      <div class="iface-card" style="--iface-color: var(--accent)">
-        <span class="iface-icon">🔄</span>
-        <div class="iface-name">CAN 2.0B Extended</div>
-        <div class="iface-desc">29-bit extended IDs for unambiguous node addressing. Works with any CAN controller:
-          Raspberry Pi, STM32, Arduino MKR, or industrial PLCs.</div>
-        <div class="iface-proto">CANH / CANL · 4-pin</div>
-      </div>
-      <div class="iface-card" style="--iface-color: var(--accent2)">
-        <span class="iface-icon">📡</span>
-        <div class="iface-name">CANopen Profile</div>
-        <div class="iface-desc">Optional CANopen DS402 motion profile firmware available. Drop-in compatible with any
-          CANopen master without custom protocol work.</div>
-        <div class="iface-proto">DS402 · CiA 301</div>
-      </div>
-      <div class="iface-card" style="--iface-color: var(--accent5)">
-        <span class="iface-icon">🔧</span>
-        <div class="iface-name">USB-C Debug Port</div>
-        <div class="iface-desc">Expose a virtual COM port for configuration, firmware updates, and live
-          oscilloscope-style current waveform inspection via USB-C.</div>
-        <div class="iface-proto">USB CDC · 115200 baud</div>
-      </div>
-      <div class="iface-card" style="--iface-color: var(--accent4)">
-        <span class="iface-icon">📌</span>
-        <div class="iface-name">GPIO Expansion</div>
-        <div class="iface-desc">4 configurable GPIO pins for limit switches, home sensors, or auxiliary outputs — all
-          addressable via CAN frames from the host.</div>
-        <div class="iface-proto">3.3V logic · 20mA</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="cta-section">
-    <div class="section-tag" style="justify-content:center">Ready to Deploy</div>
-    <h2>Start Building<br><span style="color:var(--accent)">Today</span></h2>
-    <p>Evaluation boards ship within 3 business days. Volume pricing and custom firmware support available for OEM
-      projects.</p>
-    <div class="cta-actions">
-      <button class="btn-primary">Order Eval Board — $49</button>
-      <button class="btn-secondary">Contact for OEM →</button>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="footer-grid">
+  <footer class="site-footer">
+    <div class="footer-top">
       <div class="footer-brand">
-        <div class="footer-logo">
-          <span style="color:var(--accent2)">●</span> SDC-ONE
+        <p class="brand-name">STARDUST</p>
+        <p>Intelligent axis controllers for robotics, automation, and industrial motion.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4>Product</h4>
+          <a href="#product">SDC-ONE</a>
+          <a href="#specs">Specs</a>
+          <a href="#order">Order</a>
         </div>
-        <div class="footer-tagline">Intelligent CAN Bus stepper motor controller boards for robotics, automation, and
-          industrial motion systems.</div>
-      </div>
-      <div>
-        <div class="footer-col-title">Product</div>
-        <ul class="footer-links">
-          <li><a href="#">Overview</a></li>
-          <li><a href="#">Datasheet</a></li>
-          <li><a href="#">Schematics</a></li>
-          <li><a href="#">3D Model</a></li>
-          <li><a href="#">Changelog</a></li>
-        </ul>
-      </div>
-      <div>
-        <div class="footer-col-title">Developers</div>
-        <ul class="footer-links">
-          <li><a href="#">Documentation</a></li>
-          <li><a href="#">CAN Protocol</a></li>
-          <li><a href="#">Firmware SDK</a></li>
-          <li><a href="#">Example Code</a></li>
-          <li><a href="#">Community</a></li>
-        </ul>
-      </div>
-      <div>
-        <div class="footer-col-title">Company</div>
-        <ul class="footer-links">
-          <li><a href="#">About</a></li>
-          <li><a href="#">Distributors</a></li>
-          <li><a href="#">OEM / Volume</a></li>
-          <li><a href="#">Support</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
+        <div>
+          <h4>Developers</h4>
+          <a href="#platform">Platform</a>
+          <a href="#">SDK</a>
+          <a href="#">Protocol</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Support</a>
+          <a href="mailto:contact@stardustcontrols.com">Contact</a>
+        </div>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2025 Stardust Controls. All rights reserved.</span>
-      <span>Rev B · FW 2.4.1 · CAN 2.0B Compliant · CE / RoHS</span>
+      <span>© 2026 Stardust Controls</span>
+      <span>CAN 2.0 · CE / RoHS draft</span>
     </div>
   </footer>
 
-  <script>
-    // Scroll reveal
-    const reveals = document.querySelectorAll('.reveal');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-    reveals.forEach(el => observer.observe(el));
-
-    // Animate gauges on scroll
-    const gauges = document.querySelectorAll('.gauge-fill');
-    const gaugeObserver = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          const fills = e.target.querySelectorAll('.gauge-fill');
-          fills.forEach(f => {
-            const w = f.style.width;
-            f.style.width = '0%';
-            setTimeout(() => { f.style.width = w; }, 100);
-          });
-        }
-      });
-    }, { threshold: 0.3 });
-    const dashCard = document.querySelector('.dash-grid');
-    if (dashCard) gaugeObserver.observe(dashCard);
-
-    // Live-ish ticker numbers
-    function randomize(val, range) {
-      return (parseFloat(val) + (Math.random() - 0.5) * range).toFixed(2);
-    }
-    setInterval(() => {
-      const items = document.querySelectorAll('.ticker-item span');
-      if (items[1]) items[1].textContent = Math.round(2048 + (Math.random() - 0.5) * 20) + ' steps';
-      if (items[3]) items[3].textContent = randomize(42, 1) + '°C';
-    }, 2000);
-  </script>
-
+  <script src="main.js"></script>
 </body>
-
 </html>
