@@ -6,7 +6,7 @@
   --bg-2: #15181c;
   --bg-3: #1c2127;
   --ink: #f3f1ec;
-  --muted: #9b978f;
+  --muted: #c4bfb6;
   --faint: #6a6660;
   --line: rgba(243, 241, 236, 0.1);
   --line-strong: rgba(243, 241, 236, 0.18);
@@ -188,7 +188,7 @@ button {
 .order-lede {
   margin-top: 1rem;
   color: var(--muted);
-  font-weight: 300;
+  font-weight: 500;
   font-size: 1.05rem;
   max-width: 34rem;
 }
@@ -310,7 +310,7 @@ button {
 
 .hero-lede {
   color: var(--muted);
-  font-weight: 300;
+  font-weight: 500;
   font-size: clamp(1rem, 1.6vw, 1.15rem);
   max-width: 28rem;
   margin-bottom: 1.75rem;
@@ -376,7 +376,7 @@ button {
 
 .product-feature-copy p {
   color: var(--muted);
-  font-weight: 300;
+  font-weight: 500;
   max-width: 28rem;
 }
 
@@ -467,7 +467,7 @@ button {
 
 .platform-item p {
   color: var(--muted);
-  font-weight: 300;
+  font-weight: 500;
   font-size: 0.98rem;
 }
 
@@ -508,7 +508,7 @@ button {
 .steps span {
   color: var(--muted);
   font-size: 0.92rem;
-  font-weight: 300;
+  font-weight: 500;
 }
 
 /* —— Applications —— */
@@ -567,7 +567,7 @@ button {
 .app-copy p {
   color: var(--muted);
   font-size: 0.92rem;
-  font-weight: 300;
+  font-weight: 500;
   max-width: 28rem;
 }
 
@@ -608,15 +608,16 @@ button {
 .spec-table dt {
   font-family: var(--mono);
   font-size: 0.78rem;
+  font-weight: 700;
   letter-spacing: 0.04em;
-  color: var(--faint);
+  color: var(--muted);
   text-transform: uppercase;
   align-self: center;
 }
 
 .spec-table dd {
   font-size: 1.02rem;
-  font-weight: 500;
+  font-weight: 700;
   color: var(--ink);
 }
 
@@ -682,7 +683,7 @@ button {
 .footer-brand p:last-child {
   color: var(--muted);
   font-size: 0.92rem;
-  font-weight: 300;
+  font-weight: 500;
 }
 
 .footer-cols {
