@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order SDC ONE — Stardust Controls</title>
+  <meta name="description" content="Request an SDC ONE evaluation board or OEM quote from Stardust Controls." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Stardust Controls home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">STARDUST</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html#product">Product</a>
+      <a href="index.html#platform">Platform</a>
+      <a href="about.html">About</a>
+      <a href="order.html" aria-current="page">Order</a>
+    </nav>
+    <a class="header-cta" href="order.html">Order Now</a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top" class="order-page">
+    <section class="order-page-hero">
+      <div class="hero-atmosphere" aria-hidden="true"></div>
+      <div class="order-page-intro">
+        <p class="eyebrow">Order</p>
+        <h1>Request SDC ONE</h1>
+        <p class="order-lede">
+          Tell us what you need — evaluation boards, volume pricing, or OEM support.
+          Your details are emailed to our team and we’ll follow up shortly.
+        </p>
+      </div>
+    </section>
+
+    <section class="order-page-body">
+      <form class="order-form" id="order-form" novalidate>
+        <div class="order-form-grid">
+          <label class="order-field">
+            <span>Full name *</span>
+            <input type="text" name="name" required placeholder="Your name" autocomplete="name" />
+          </label>
+
+          <label class="order-field">
+            <span>Email *</span>
+            <input type="email" name="email" required placeholder="you@company.com" autocomplete="email" />
+          </label>
+
+          <label class="order-field">
+            <span>Phone</span>
+            <input type="tel" name="phone" placeholder="+91 …" autocomplete="tel" />
+          </label>
+
+          <label class="order-field">
+            <span>Company / organization</span>
+            <input type="text" name="company" placeholder="Company name" autocomplete="organization" />
+          </label>
+
+          <label class="order-field">
+            <span>Product *</span>
+            <select name="product" required>
+              <option value="SDC ONE">SDC ONE — axis controller</option>
+              <option value="SDC ONE Eval Kit">SDC ONE evaluation kit</option>
+              <option value="OEM / custom">OEM / custom firmware</option>
+            </select>
+          </label>
+
+          <label class="order-field">
+            <span>Quantity *</span>
+            <input type="number" name="quantity" required min="1" value="1" />
+          </label>
+
+          <label class="order-field order-field-full">
+            <span>Shipping / billing address</span>
+            <textarea name="address" rows="3" placeholder="Street, city, state, PIN, country" autocomplete="street-address"></textarea>
+          </label>
+
+          <label class="order-field order-field-full">
+            <span>Order notes</span>
+            <textarea name="notes" rows="4" placeholder="Timeline, voltage/current needs, custom firmware, distributor request…"></textarea>
+          </label>
+        </div>
+
+        <p class="order-form-note">
+          Required fields are marked *. Clicking submit emails the request directly to
+          <strong>rajatkumar2312000@gmail.com</strong>.
+        </p>
+        <p class="order-form-status" id="order-status" role="status" aria-live="polite" hidden></p>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="submit" id="order-submit">Submit order request</button>
+          <a class="btn btn-ghost" href="docs/SDC-ONE-Datasheet.pdf" download="SDC-ONE-Datasheet.pdf">Download Datasheet</a>
+        </div>
+      </form>
+
+      <aside class="order-side">
+        <figure class="order-side-visual">
+          <img src="images/SDC-ONE-15.png" alt="SDC ONE product" width="800" height="600" />
+        </figure>
+        <div class="order-side-copy">
+          <h2>What happens next</h2>
+          <ol>
+            <li>Your request is emailed to us immediately.</li>
+            <li>We confirm availability, pricing, and lead time.</li>
+            <li>We follow up on payment and shipping details.</li>
+          </ol>
+          <p>
+            Prefer email directly?
+            <a class="text-link" href="mailto:rajatkumar2312000@gmail.com" target="_blank" rel="noopener noreferrer">Write to us</a>
+          </p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="brand-name">STARDUST</p>
+        <p>Intelligent axis controllers for robotics, automation, and industrial motion.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h4>Product</h4>
+          <a href="index.html#product">SDC-ONE</a>
+          <a href="index.html#specs">Specs</a>
+          <a href="order.html">Order</a>
+        </div>
+        <div>
+          <h4>Developers</h4>
+          <a href="index.html#platform">Platform</a>
+          <a href="#">SDK</a>
+          <a href="#">Protocol</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="about.html">About</a>
+          <a href="#">Support</a>
+          <a href="mailto:rajatkumar2312000@gmail.com" target="_blank" rel="noopener noreferrer">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Stardust Controls</span>
+      <span>CAN 2.0 · CE / RoHS draft</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    (function () {
+      var form = document.getElementById("order-form");
+      var statusEl = document.getElementById("order-status");
+      var submitBtn = document.getElementById("order-submit");
+      if (!form || !statusEl || !submitBtn) return;
+
+      var ENDPOINT = "https://formsubmit.co/ajax/rajatkumar2312000@gmail.com";
+
+      function setStatus(message, type) {
+        statusEl.hidden = !message;
+        statusEl.textContent = message || "";
+        statusEl.className = "order-form-status" + (type ? " is-" + type : "");
+      }
+
+      form.addEventListener("submit", async function (event) {
+        event.preventDefault();
+
+        if (window.location.protocol === "file:") {
+          setStatus(
+            "Open this page via the web server (http://localhost:8765/order.html), not as a downloaded HTML file.",
+            "error"
+          );
+          return;
+        }
+
+        if (!form.reportValidity()) return;
+
+        var data = {
+          name: form.name.value.trim(),
+          email: form.email.value.trim(),
+          phone: form.phone.value.trim() || "—",
+          company: form.company.value.trim() || "—",
+          product: form.product.value,
+          quantity: form.quantity.value,
+          address: form.address.value.trim() || "—",
+          notes: form.notes.value.trim() || "—",
+          _subject: "SDC ONE order request — " + form.name.value.trim(),
+          _template: "table",
+          _captcha: "false",
+        };
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending…";
+        setStatus("Sending your request…", "pending");
+
+        try {
+          var response = await fetch(ENDPOINT, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Accept: "application/json",
+            },
+            body: JSON.stringify(data),
+          });
+          var result = await response.json().catch(function () {
+            return {};
+          });
+
+          if (!response.ok || result.success === "false" || result.success === false) {
+            throw new Error(result.message || "Could not send the request.");
+          }
+
+          window.location.href = "order-thanks.html";
+        } catch (err) {
+          setStatus(
+            (err && err.message ? err.message + " " : "") +
+              "If this is the first request, check rajatkumar2312000@gmail.com for a FormSubmit activation email and confirm it, then try again.",
+            "error"
+          );
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Submit order request";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

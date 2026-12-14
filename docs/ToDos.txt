@@ -1,0 +1,5 @@
+TODOs:
+- Edit the right weight of the board.
+- add the connector information image in the website and also in the datasheet. (datasheet placeholder done; website TBD)
+- Update the specifications with the TMC5130 datasheet reference and connector information.
+- Add dimentions of the board in the datasheet. (done)
